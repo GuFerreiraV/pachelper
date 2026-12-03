@@ -3,6 +3,8 @@
 Interface gráfica simples para os comandos do `pacman` que uso no dia a dia no CachyOS/Arch.
 O guia que originou o projeto está em [`pacman-comandos.md`](pacman-comandos.md).
 
+![alt text](image.png)
+
 ## O que faz
 
 - **Buscar** pacotes nos repositórios (`-Ss`) com botão para instalar direto.
