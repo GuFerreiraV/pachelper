@@ -1,0 +1,5 @@
+__pycache__/
+*.py[cod]
+
+# Apresentação local, não faz parte do projeto
+Apresentacao_Treinamento_GPI_Dezembro_2026.pptx

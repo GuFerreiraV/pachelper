@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=Application
+Name=PacHelper
+GenericName=Gerenciador de pacotes
+Comment=Interface gráfica simples para os comandos do pacman
+Exec=@ROOT@/run.sh
+Icon=pachelper
+Terminal=false
+Categories=System;PackageManager;
+Keywords=pacman;arch;cachyos;pacotes;atualizar;
+StartupNotify=true
+StartupWMClass=pachelper
